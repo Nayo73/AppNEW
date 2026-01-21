@@ -1,0 +1,8 @@
+
+{
+  "name": "Dividimos Coño! - Divisor de Cuentas Inteligente",
+  "description": "Una aplicación para dividir la cuenta de cenas escaneando el ticket. Gestiona comensales, productos y consumos individuales o compartidos de forma sencilla.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
